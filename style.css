@@ -1,0 +1,55 @@
+h1 {
+  color: #4caf50; /*đây là dòng dùng để tô màu cho dòng h1 */
+  text-align: center; /*đây là dòng dùng đẻ khi mà  viết chữ thì nó sẽ in vào giữa */
+  background-color: #e8f5e9; /* là dòng dùng để tạo màu cho bên ngoài dòng */
+}
+body {
+  background-color: #f5f5f5;
+  color: #333333;
+}
+.task-input {
+  display: flex;
+  justify-content: center; /* căn giữa cả nhóm */
+  align-items: center; /* căn giữa theo chiều dọc */
+  gap: 10px; /* khoảng cách giữa input và button */
+  margin-top: 50px;
+}
+
+input {
+  text-align: center;
+  height: 18px;
+  width: 400px;
+  padding: 10px 15px;
+  font-size: 17px; /* đây là độ to của chữ */
+  border-radius: 10px; /* đây là làm tròn khung viền */
+  border: 2px solid #4caf50; /* 2px là số của khung còn solid là đường khung lièn kề không ngắt quãng màu xanh */
+}
+
+button {
+  /* đây chính là dòng mà chúng ta style thẻ button */
+  background-color: #f5f5f5;
+  height: 40px; /* đây là chiều rộng*/
+  width: 150px; /* đây là chiều dài */
+  font-size: 17px; /* đây là font chữ */
+  border-radius: 10px;
+  border: 2px solid #4caf50;
+  cursor: pointer; /* đây là một thuộc tính nhỏ của css nhưng khá thú vị được dùng trong đa số các trang web */
+  /*tức là khi nhấp chuột tới vị trí thẻ thì nó sẽ hiện ra hình bàn tay giúp ta biết được rằng cái này có thể nhấp vào được
+  thường được dùng trong thẻ button hay khi chúng ta truyền một đường link liên kết vào trang web */
+}
+
+.task-input button:hover {
+  /* thứ tự được sắp xếp theo order 1và 2*/
+  background-color: #45a049;
+  color: white;
+}
+.task-input input {
+  order: 1;
+}
+.task-input button {
+  order: 2;
+}
+li {
+  justify-content: center;
+  align-items: center;
+}

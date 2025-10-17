@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To_Do_list</title>
+    <link rel="stylesheet" href="style.css">
+    <!--đây là dòng dùng để kết nối với file css-->
+</head>
+
+<body>
+    <h1>To_Do_List</h1>
+    <!--tiêu đề trang web-->
+    <div class="task-input"> <!--task input ở đây là một lớp tên dùng đẻ gộp những thẻ trong đó -->
+        <!--thẻ div dùng để nhóm hai phần tử này lại thành một khối-->
+        <button id="addBtn" type="button" onclick="addTask">hãy chạm vào tôi!</button>
+        <!--dùng để tạo một nút ấn với tiêu đề là hãy chạm vào tôi -->
+        <input type="text" id="newTask" placeholder="nhập công việc mới">
+        <!--đây là dòng input dùng để nhập thông tin vào trong đó newtask là -->
+    </div>
+    <ul id="taskList"></ul>
+    <script src="by.js"></script>
+    <!--dòng này dùng để kết nối với file js-->
+</body>
+
+</html>
